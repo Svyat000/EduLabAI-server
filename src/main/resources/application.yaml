@@ -1,0 +1,16 @@
+ktor:
+  application:
+    modules:
+      - app.ApplicationKt.module
+  deployment:
+    port: 8080
+
+  jwt:
+    domain: "https://jwt-provider-domain/"
+    audience: "jwt-audience"
+    realm: "ktor sample app"
+    secret: ${JWT_SECRET}
+    issuer: "http://0.0.0.0:8080/"
+
+  mistral:
+    api_key: ${MISTRAL_API_KEY}
